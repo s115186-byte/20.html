@@ -1,36 +1,24 @@
 <!DOCTYPE html>
-<html lang=3D"zh-Hant">
+<html lang="zh-Hant">
 <head>
-<meta charset=3D"UTF-8">
-<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
-0">
-<title>=E5=81=A5=E5=BA=B7=E9=A4=90=E7=9B=A4=E5=A4=A7=E6=8C=91=E6=88=B0=E8=
-=88=87=E5=8B=95=E7=89=A9=E4=BA=BA=E6=A0=BC=E6=B8=AC=E9=A9=97</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>健康餐盤大挑戰與動物人格測驗</title>
 <style>
-/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D
-1. =E8=AE=8A=E6=95=B8=E8=88=87=E5=9F=BA=E7=A4=8E=E6=A8=A3=E5=BC=8F (=E6=BA=
-=AB=E6=9F=94=E5=A5=B6=E6=B2=B9=E7=B1=B3=E7=99=BD=E9=85=8D=E8=89=B2)
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D */
+/* =========================================
+1. 變數與基礎樣式 (溫柔奶油米白配色)
+========================================= */
 :root {
---bg-color: #FAF6F0; /* =E5=A5=B6=E6=B2=B9=E7=B1=B3=E7=99=BD=E5=BA=95=E8=89=
-=B2 */
---card-bg: #FFFFFF; /* =E7=B4=94=E7=99=BD=E5=8D=A1=E7=89=87=E8=83=8C=E6=99=
-=AF */
---text-main: #4A433D; /* =E6=BA=AB=E6=BD=A4=E6=B7=B1=E8=A4=90=E4=B8=BB=E6=
-=96=87=E5=AD=97 */
---text-muted: #8C8278; /* =E6=9F=94=E5=92=8C=E6=AC=A1=E8=A6=81=E6=96=87=E5=
-=AD=97 */
---sage-green: #7C9A82; /* =E9=BC=A0=E5=B0=BE=E8=8D=89=E7=B6=A0=E4=B8=BB=E8=
-=89=B2 */
---sage-dark: #68846D; /* =E6=B7=B1=E9=BC=A0=E5=B0=BE=E8=8D=89=E7=B6=A0 */
---sage-light: #EDF2EE; /* =E6=B7=BA=E9=BC=A0=E5=B0=BE=E8=8D=89=E7=B6=A0 */
---terracotta: #D9825B; /* =E6=BA=AB=E6=9A=96=E9=99=B6=E5=9C=9F=E6=A9=98=E9=
-=BB=9E=E7=B6=B4 */
---terracotta-light: #FAEDE7; /* =E6=B7=BA=E9=99=B6=E5=9C=9F=E6=A9=98 */
---border-color: #EBE3D8; /* =E6=9F=94=E5=92=8C=E9=82=8A=E6=A1=86=E8=89=B2 *=
-/
+--bg-color: #FAF6F0; /* 奶油米白底色 */
+--card-bg: #FFFFFF; /* 純白卡片背景 */
+--text-main: #4A433D; /* 溫潤深褐主文字 */
+--text-muted: #8C8278; /* 柔和次要文字 */
+--sage-green: #7C9A82; /* 鼠尾草綠主色 */
+--sage-dark: #68846D; /* 深鼠尾草綠 */
+--sage-light: #EDF2EE; /* 淺鼠尾草綠 */
+--terracotta: #D9825B; /* 溫暖陶土橘點綴 */
+--terracotta-light: #FAEDE7; /* 淺陶土橘 */
+--border-color: #EBE3D8; /* 柔和邊框色 */
 --shadow-soft: 0 8px 24px rgba(74, 67, 61, 0.06);
 --radius-lg: 22px;
 --radius-md: 16px;
@@ -44,8 +32,7 @@ padding: 0;
 }
 
 body {
-font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei",
-sans-serif;
+font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
 background-color: var(--bg-color);
 color: var(--text-main);
 line-height: 1.6;
@@ -56,7 +43,7 @@ justify-content: center;
 align-items: flex-start;
 }
 
-/* =E4=B8=BB=E5=AE=B9=E5=99=A8 */
+/* 主容器 */
 .app-container {
 width: 100%;
 max-width: 960px;
@@ -71,12 +58,9 @@ border: 1px solid var(--border-color);
 display: none !important;
 }
 
-/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D
-2. =E9=A0=82=E9=83=A8=E6=A8=99=E9=A1=8C=E5=88=97=E8=88=87=E7=8B=80=E6=85=8B=
-=E9=A1=AF=E7=A4=BA
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D */
+/* =========================================
+2. 頂部標題列與狀態顯示
+========================================= */
 .top-header {
 display: flex;
 flex-wrap: wrap;
@@ -124,7 +108,7 @@ border-color: rgba(217, 130, 91, 0.35);
 color: #B45D37;
 }
 
-/* =E6=8C=89=E9=88=95=E6=A8=A3=E5=BC=8F */
+/* 按鈕樣式 */
 .btn {
 display: inline-flex;
 align-items: center;
@@ -167,11 +151,9 @@ border: 1px solid var(--border-color);
 background-color: var(--border-color);
 }
 
-/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D
-3. =E9=96=8B=E5=A7=8B=E7=95=AB=E9=9D=A2
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D */
+/* =========================================
+3. 開始畫面
+========================================= */
 .intro-section {
 text-align: center;
 padding: 16px 0 24px;
@@ -217,12 +199,9 @@ border-radius: 50%;
 background-color: var(--terracotta);
 }
 
-/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D
-4. =E9=81=8A=E6=88=B2=E5=8D=80=EF=BC=9A=E4=B8=8A=E6=96=B9=E3=80=8C=E9=A3=9F=
-=E6=9D=90=E9=81=B8=E6=93=87=E5=8D=80=E3=80=8D
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D */
+/* =========================================
+4. 遊戲區：上方「食材選擇區」
+========================================= */
 .section-title-row {
 display: flex;
 justify-content: space-between;
@@ -302,12 +281,9 @@ color: var(--text-main);
 line-height: 1.3;
 }
 
-/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D
-5. =E9=81=8A=E6=88=B2=E5=8D=80=EF=BC=9A=E4=B8=8B=E6=96=B9=E3=80=8C=E4=BD=A0=
-=E7=9A=84=E9=A4=90=E7=9B=A4=E5=8D=80=E3=80=8D
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D */
+/* =========================================
+5. 遊戲區：下方「你的餐盤區」
+========================================= */
 .plate-area {
 background-color: var(--bg-color);
 border: 1px solid var(--border-color);
@@ -379,11 +355,9 @@ gap: 12px;
 flex-wrap: wrap;
 }
 
-/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D
-6. =E5=96=AE=E5=B1=80=E7=B5=90=E7=AE=97=E7=95=AB=E9=9D=A2
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D */
+/* =========================================
+6. 單局結算畫面
+========================================= */
 .result-card {
 background-color: var(--bg-color);
 border-radius: var(--radius-lg);
@@ -477,12 +451,9 @@ width: 34px;
 height: 34px;
 }
 
-/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D
-7. =E6=9C=80=E7=B5=82=E5=8B=95=E7=89=A9=E4=BA=BA=E6=A0=BC=E7=B5=90=E7=AE=97=
-=E7=95=AB=E9=9D=A2
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D */
+/* =========================================
+7. 最終動物人格結算畫面
+========================================= */
 .final-section {
 text-align: center;
 padding: 8px 0;
@@ -572,7 +543,7 @@ font-weight: 600;
 border-bottom: none;
 }
 
-/* =E6=8F=90=E7=A4=BA=E8=A8=8A=E6=81=AF (=E5=8F=96=E4=BB=A3 alert) */
+/* 提示訊息 (取代 alert) */
 .toast {
 position: fixed;
 bottom: 24px;
@@ -594,12 +565,9 @@ z-index: 99;
 opacity: 1;
 }
 
-/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D
-8. =E9=9F=BF=E6=87=89=E5=BC=8F=E8=AA=BF=E6=95=B4 (=E5=B9=B3=E6=9D=BF=E8=88=
-=87=E6=89=8B=E6=A9=9F)
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D */
+/* =========================================
+8. 響應式調整 (平板與手機)
+========================================= */
 @media (max-width: 820px) {
 .food-grid {
 grid-template-columns: repeat(4, 1fr);
@@ -635,683 +603,489 @@ grid-template-columns: 1fr;
 </head>
 <body>
 
-<main class=3D"app-container">
-<!-- =E9=A0=82=E9=83=A8=E6=A8=99=E9=A1=8C=E5=88=97=EF=BC=9A=E9=81=8A=E6=88=
-=B2=E5=90=8D=E7=A8=B1=E3=80=81=E5=B1=80=E6=95=B8=E3=80=81=E7=9B=AE=E6=A8=99=
-=E5=A4=A7=E5=8D=A1 -->
-<header class=3D"top-header">
-<div class=3D"brand-title">
-<h1>=E5=81=A5=E5=BA=B7=E9=A4=90=E7=9B=A4=E5=A4=A7=E6=8C=91=E6=88=B0</h1>
-<p>=E9=9D=A0=E7=9B=B4=E8=A6=BA=E6=8C=91=E9=81=B8=E4=BA=94=E6=A8=A3=E9=A3=9F=
-=E6=9D=90=EF=BC=8C=E6=B8=AC=E5=87=BA=E4=BD=A0=E7=9A=84=E5=8F=AF=E6=84=9B=E5=
-=8B=95=E7=89=A9=E4=BA=BA=E6=A0=BC</p>
+<main class="app-container">
+<!-- 頂部標題列：遊戲名稱、局數、目標大卡 -->
+<header class="top-header">
+<div class="brand-title">
+<h1>健康餐盤大挑戰</h1>
+<p>靠直覺挑選五樣食材，測出你的可愛動物人格</p>
 </div>
-<div class=3D"status-pills" id=3D"header-status">
-<span class=3D"pill" id=3D"round-pill">=E5=85=B1=E4=B8=89=E5=B1=80=E6=8C=91=
-=E6=88=B0</span>
-<span class=3D"pill pill-target" id=3D"target-pill">=E7=9B=AE=E6=A8=99=E7=
-=AF=84=E5=9C=8D =C2=B1100 =E5=A4=A7=E5=8D=A1</span>
+<div class="status-pills" id="header-status">
+<span class="pill" id="round-pill">共三局挑戰</span>
+<span class="pill pill-target" id="target-pill">目標範圍 ±100 大卡</span>
 </div>
 </header>
 
-<!-- =E7=95=AB=E9=9D=A2=E4=B8=80=EF=BC=9A=E9=96=8B=E5=A7=8B=E4=BB=8B=E7=B4=
-=B9 -->
-<section id=3D"start-screen" class=3D"intro-section">
-<div class=3D"rules-card">
-<h2>=E9=81=8A=E6=88=B2=E8=A6=8F=E5=89=87</h2>
+<!-- 畫面一：開始介紹 -->
+<section id="start-screen" class="intro-section">
+<div class="rules-card">
+<h2>遊戲規則</h2>
 <ul>
-<li>=E6=AF=8F=E5=9B=9E=E5=90=88=E5=85=B1=E6=9C=89 <strong>3 =E5=B1=80=E6=8C=
-=91=E6=88=B0</strong>=EF=BC=8C=E9=9B=A3=E5=BA=A6=E9=81=9E=E5=A2=9E=EF=BC=8C=
-=E7=9B=AE=E6=A8=99=E7=86=B1=E9=87=8F=E5=88=86=E5=88=A5=E7=82=BA <strong>700=
-=E3=80=81950=E3=80=811200
-=E5=A4=A7=E5=8D=A1</strong>=E3=80=82</li>
-<li>=E6=AF=8F=E4=B8=80=E5=B1=80=E8=AB=8B=E5=BE=9E=E4=B8=8A=E6=96=B9 18 =E7=
-=A8=AE=E5=8F=B0=E7=81=A3=E5=B8=B8=E8=A6=8B=E9=A3=9F=E7=89=A9=E4=B8=AD=EF=BC=
-=8C=E6=8C=91=E9=81=B8=E5=89=9B=E5=A5=BD <strong>5 =E7=A8=AE=E4=B8=8D=E5=90=
-=8C=E9=A3=9F=E6=9D=90</strong> =E6=94=BE=E9=80=B2=E4=B8=8B=E6=96=B9=E9=A4=
-=90=E7=9B=A4=E3=80=82</li>
-<li>=E9=81=8A=E6=88=B2=E9=81=8E=E7=A8=8B=E4=B8=AD<strong>=E4=B8=8D=E6=9C=83=
-=E9=A1=AF=E7=A4=BA=E4=BB=BB=E4=BD=95=E7=86=B1=E9=87=8F=E6=95=B8=E5=AD=97</s=
-trong>=EF=BC=8C=E8=AB=8B=E5=AE=8C=E5=85=A8=E6=86=91=E8=97=89=E7=9B=B4=E8=A6=
-=BA=E6=90=AD=E9=85=8D=E3=80=82</li>
-<li>=E9=80=81=E5=87=BA=E5=BE=8C=E6=8F=AD=E6=9B=89=E7=9C=9F=E5=AF=A6=E7=86=
-=B1=E9=87=8F=EF=BC=8C=E8=AA=A4=E5=B7=AE=E5=9C=A8 <strong>=C2=B1100 =E5=A4=
-=A7=E5=8D=A1=E4=BB=A5=E5=85=A7</strong> =E5=8D=B3=E7=82=BA=E9=81=8E=E9=97=
-=9C=E3=80=82</li>
-<li>=E4=B8=89=E5=B1=80=E7=B5=90=E6=9D=9F=E5=BE=8C=EF=BC=8C=E7=B3=BB=E7=B5=
-=B1=E6=9C=83=E4=BE=9D=E6=93=9A=E4=BD=A0=E7=9A=84=E9=81=8E=E9=97=9C=E6=95=B8=
-=E8=88=87=E7=86=B1=E9=87=8F=E5=82=BE=E5=90=91=EF=BC=8C=E6=8F=AD=E6=9B=89=E5=
-=B0=88=E5=B1=AC=E5=8B=95=E7=89=A9=E4=BA=BA=E6=A0=BC=E3=80=82</li>
+<li>每回合共有 <strong>3 局挑戰</strong>，難度遞增，目標熱量分別為 <strong>700、950、1200 大卡</strong>。</li>
+<li>每一局請從上方 18 種台灣常見食物中，挑選剛好 <strong>5 種不同食材</strong> 放進下方餐盤。</li>
+<li>遊戲過程中<strong>不會顯示任何熱量數字</strong>，請完全憑藉直覺搭配。</li>
+<li>送出後揭曉真實熱量，誤差在 <strong>±100 大卡以內</strong> 即為過關。</li>
+<li>三局結束後，系統會依據你的過關數與熱量傾向，揭曉專屬動物人格。</li>
 </ul>
 </div>
-<button id=3D"btn-start" class=3D"btn btn-primary">=E9=96=8B=E5=A7=8B=E7=AC=
-=AC=E4=B8=80=E5=B1=80=E6=8C=91=E6=88=B0</button>
+<button id="btn-start" class="btn btn-primary">開始第一局挑戰</button>
 </section>
 
-<!-- =E7=95=AB=E9=9D=A2=E4=BA=8C=EF=BC=9A=E9=81=8A=E6=88=B2=E9=80=B2=E8=A1=
-=8C=E4=B8=AD (=E4=B8=8A=E6=96=B9=E9=A3=9F=E6=9D=90=E9=81=B8=E6=93=87=E3=80=
-=81=E4=B8=8B=E6=96=B9=E9=A4=90=E7=9B=A4) -->
-<section id=3D"game-screen" class=3D"hidden">
-<!-- =E4=B8=8A=E6=96=B9=EF=BC=9A=E9=A3=9F=E6=9D=90=E9=81=B8=E6=93=87=E5=8D=
-=80 -->
-<div class=3D"section-title-row">
-<h2>=E9=A3=9F=E6=9D=90=E9=81=B8=E6=93=87=E5=8D=80</h2>
-<span class=3D"section-hint">=E9=BB=9E=E6=93=8A=E5=9C=96=E7=89=87=E5=B0=87=
-=E9=A3=9F=E6=9D=90=E5=8A=A0=E5=85=A5=E4=B8=8B=E6=96=B9=E9=A4=90=E7=9B=A4</s=
-pan>
+<!-- 畫面二：遊戲進行中 (上方食材選擇、下方餐盤) -->
+<section id="game-screen" class="hidden">
+<!-- 上方：食材選擇區 -->
+<div class="section-title-row">
+<h2>食材選擇區</h2>
+<span class="section-hint">點擊圖片將食材加入下方餐盤</span>
 </div>
-<div class=3D"food-grid" id=3D"food-grid">
-<!-- =E7=94=B1 JavaScript =E5=8B=95=E6=85=8B=E7=94=A2=E7=94=9F 18 =E7=A8=AE=
- SVG =E9=A3=9F=E6=9D=90=E5=8D=A1=E7=89=87 -->
+<div class="food-grid" id="food-grid">
+<!-- 由 JavaScript 動態產生 18 種 SVG 食材卡片 -->
 </div>
 
-<!-- =E4=B8=8B=E6=96=B9=EF=BC=9A=E4=BD=A0=E7=9A=84=E9=A4=90=E7=9B=A4=E5=8D=
-=80 -->
-<div class=3D"plate-area">
-<div class=3D"section-title-row">
-<h2>=E4=BD=A0=E7=9A=84=E9=A4=90=E7=9B=A4 (<span id=3D"selected-count">0</sp=
-an> / 5)</h2>
-<span class=3D"section-hint">=E9=BB=9E=E6=93=8A=E9=A4=90=E7=9B=A4=E5=85=A7=
-=E7=9A=84=E9=A3=9F=E6=9D=90=E5=8F=AF=E7=A7=BB=E9=99=A4</span>
+<!-- 下方：你的餐盤區 -->
+<div class="plate-area">
+<div class="section-title-row">
+<h2>你的餐盤 (<span id="selected-count">0</span> / 5)</h2>
+<span class="section-hint">點擊餐盤內的食材可移除</span>
 </div>
-<div class=3D"plate-slots" id=3D"plate-slots">
-<!-- =E7=94=B1 JavaScript =E5=8B=95=E6=85=8B=E7=94=A2=E7=94=9F 5 =E5=80=8B=
-=E9=A4=90=E7=9B=A4=E4=BD=8D=E7=BD=AE -->
+<div class="plate-slots" id="plate-slots">
+<!-- 由 JavaScript 動態產生 5 個餐盤位置 -->
 </div>
-<div class=3D"plate-actions">
-<button id=3D"btn-clear" class=3D"btn btn-secondary">=E6=B8=85=E7=A9=BA=E9=
-=87=8D=E9=81=B8</button>
-<button id=3D"btn-submit" class=3D"btn btn-primary" disabled>=E9=80=81=E5=
-=87=BA=E9=A4=90=E7=9B=A4</button>
+<div class="plate-actions">
+<button id="btn-clear" class="btn btn-secondary">清空重選</button>
+<button id="btn-submit" class="btn btn-primary" disabled>送出餐盤</button>
 </div>
 </div>
 </section>
 
-<!-- =E7=95=AB=E9=9D=A2=E4=B8=89=EF=BC=9A=E5=96=AE=E5=B1=80=E7=B5=90=E7=AE=
-=97 -->
-<section id=3D"round-result-screen" class=3D"hidden">
-<div class=3D"result-card">
-<span id=3D"round-badge" class=3D"result-badge pass">=E6=9C=AC=E5=B1=80=E9=
-=81=8E=E9=97=9C</span>
-<h2 id=3D"round-result-title">=E7=9B=B4=E8=A6=BA=E5=BE=88=E6=BA=96=EF=BC=8C=
-=E6=90=AD=E9=85=8D=E5=BE=97=E5=89=9B=E5=89=9B=E5=A5=BD</h2>
+<!-- 畫面三：單局結算 -->
+<section id="round-result-screen" class="hidden">
+<div class="result-card">
+<span id="round-badge" class="result-badge pass">本局過關</span>
+<h2 id="round-result-title">直覺很準，搭配得剛剛好</h2>
 
-<div class=3D"result-summary-grid">
-<div class=3D"summary-box">
-<div class=3D"label">=E7=9B=AE=E6=A8=99=E7=86=B1=E9=87=8F</div>
-<div class=3D"value" id=3D"res-target">700 =E5=A4=A7=E5=8D=A1</div>
+<div class="result-summary-grid">
+<div class="summary-box">
+<div class="label">目標熱量</div>
+<div class="value" id="res-target">700 大卡</div>
 </div>
-<div class=3D"summary-box">
-<div class=3D"label">=E5=AF=A6=E9=9A=9B=E7=B8=BD=E7=86=B1=E9=87=8F</div>
-<div class=3D"value" id=3D"res-actual">720 =E5=A4=A7=E5=8D=A1</div>
+<div class="summary-box">
+<div class="label">實際總熱量</div>
+<div class="value" id="res-actual">720 大卡</div>
 </div>
-<div class=3D"summary-box">
-<div class=3D"label">=E8=AA=A4=E5=B7=AE</div>
-<div class=3D"value" id=3D"res-diff">+20 =E5=A4=A7=E5=8D=A1</div>
+<div class="summary-box">
+<div class="label">誤差</div>
+<div class="value" id="res-diff">+20 大卡</div>
 </div>
 </div>
 
-<div class=3D"kcal-detail-list">
-<h3>=E6=9C=AC=E5=B1=80=E4=BA=94=E6=A8=A3=E9=A3=9F=E6=9D=90=E7=9C=9F=E5=AF=
-=A6=E7=86=B1=E9=87=8F</h3>
-<div id=3D"res-detail-rows">
-<!-- =E7=94=B1 JavaScript =E5=8B=95=E6=85=8B=E5=A1=AB=E5=85=A5 -->
+<div class="kcal-detail-list">
+<h3>本局五樣食材真實熱量</h3>
+<div id="res-detail-rows">
+<!-- 由 JavaScript 動態填入 -->
 </div>
 </div>
 
-<button id=3D"btn-next-round" class=3D"btn btn-primary">=E9=80=B2=E5=85=A5=
-=E4=B8=8B=E4=B8=80=E5=B1=80</button>
+<button id="btn-next-round" class="btn btn-primary">進入下一局</button>
 </div>
 </section>
 
-<!-- =E7=95=AB=E9=9D=A2=E5=9B=9B=EF=BC=9A=E6=9C=80=E7=B5=82=E5=8B=95=E7=89=
-=A9=E4=BA=BA=E6=A0=BC=E7=B5=90=E7=AE=97 -->
-<section id=3D"final-screen" class=3D"hidden">
-<div class=3D"final-section">
-<div class=3D"animal-avatar" id=3D"animal-svg-container">
-<!-- =E7=94=B1 JavaScript =E5=8B=95=E6=85=8B=E5=A1=AB=E5=85=A5=E5=8B=95=E7=
-=89=A9 SVG =E6=8F=92=E7=95=AB -->
+<!-- 畫面四：最終動物人格結算 -->
+<section id="final-screen" class="hidden">
+<div class="final-section">
+<div class="animal-avatar" id="animal-svg-container">
+<!-- 由 JavaScript 動態填入動物 SVG 插畫 -->
 </div>
-<h2 class=3D"animal-name" id=3D"animal-name">=E6=B0=B4=E8=B1=9A</h2>
-<p class=3D"animal-subtitle" id=3D"animal-subtitle">=E6=83=85=E7=B7=92=E7=
-=A9=A9=E5=AE=9A=E3=80=81=E7=AF=80=E5=A5=8F=E5=89=9B=E5=89=9B=E5=A5=BD=E7=9A=
-=84=E5=B9=B3=E8=A1=A1=E5=A4=A7=E5=B8=AB</p>
+<h2 class="animal-name" id="animal-name">水豚</h2>
+<p class="animal-subtitle" id="animal-subtitle">情緒穩定、節奏剛剛好的平衡大師</p>
 
-<div class=3D"persona-grid">
-<div class=3D"persona-box">
-<h3>=E5=80=8B=E6=80=A7=E4=BB=8B=E7=B4=B9</h3>
-<p id=3D"animal-desc"></p>
+<div class="persona-grid">
+<div class="persona-box">
+<h3>個性介紹</h3>
+<p id="animal-desc"></p>
 </div>
-<div class=3D"persona-box">
-<h3>=E9=A3=B2=E9=A3=9F=E5=B0=8F=E5=BB=BA=E8=AD=B0</h3>
-<p id=3D"animal-advice"></p>
+<div class="persona-box">
+<h3>飲食小建議</h3>
+<p id="animal-advice"></p>
 </div>
 </div>
 
-<table class=3D"history-table">
+<table class="history-table">
 <thead>
 <tr>
-<th>=E5=B1=80=E6=95=B8</th>
-<th>=E7=9B=AE=E6=A8=99=E7=86=B1=E9=87=8F</th>
-<th>=E5=AF=A6=E9=9A=9B=E7=86=B1=E9=87=8F</th>
-<th>=E8=AA=A4=E5=B7=AE</th>
-<th>=E7=B5=90=E6=9E=9C</th>
+<th>局數</th>
+<th>目標熱量</th>
+<th>實際熱量</th>
+<th>誤差</th>
+<th>結果</th>
 </tr>
 </thead>
-<tbody id=3D"history-tbody">
-<!-- =E7=94=B1 JavaScript =E5=8B=95=E6=85=8B=E5=A1=AB=E5=85=A5=E4=B8=89=E5=
-=B1=80=E6=88=90=E7=B8=BE -->
+<tbody id="history-tbody">
+<!-- 由 JavaScript 動態填入三局成績 -->
 </tbody>
 </table>
 
-<button id=3D"btn-restart" class=3D"btn btn-primary">=E5=86=8D=E7=8E=A9=E4=
-=B8=80=E6=AC=A1</button>
+<button id="btn-restart" class="btn btn-primary">再玩一次</button>
 </div>
 </section>
 </main>
 
-<div id=3D"toast" class=3D"toast"></div>
+<div id="toast" class="toast"></div>
 
 <script>
-/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D
-1. =E9=81=8A=E6=88=B2=E8=A8=AD=E5=AE=9A=E5=B8=B8=E6=95=B8
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D */
-const ROUND_CONFIGS =3D [
-{ round: 1, level: "=E7=B0=A1=E5=96=AE", target: 700 },
-{ round: 2, level: "=E4=B8=AD=E7=AD=89", target: 950 },
-{ round: 3, level: "=E5=9B=B0=E9=9B=A3", target: 1200 }
+/* =========================================
+1. 遊戲設定常數
+========================================= */
+const ROUND_CONFIGS = [
+{ round: 1, level: "簡單", target: 700 },
+{ round: 2, level: "中等", target: 950 },
+{ round: 3, level: "困難", target: 1200 }
 ];
-const TOLERANCE =3D 100; // =E5=AE=B9=E8=A8=B1=E8=AA=A4=E5=B7=AE =C2=B1100 =
-=E5=A4=A7=E5=8D=A1
-const MAX_SLOTS =3D 5; // =E6=AF=8F=E5=B1=80=E5=9B=BA=E5=AE=9A=E9=81=B8 5 =
-=E6=A8=A3=E9=A3=9F=E6=9D=90
+const TOLERANCE = 100; // 容許誤差 ±100 大卡
+const MAX_SLOTS = 5; // 每局固定選 5 樣食材
 
-/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D
-2. 18 =E7=A8=AE=E5=8F=B0=E7=81=A3=E5=B8=B8=E8=A6=8B=E9=A3=9F=E7=89=A9=E8=B3=
-=87=E6=96=99=E8=88=87=E7=B0=A1=E7=B4=84 SVG =E6=8F=92=E7=95=AB
-(=E6=B3=A8=E6=84=8F=EF=BC=9A=E7=86=B1=E9=87=8F=E5=83=85=E6=96=BC=E7=B5=90=
-=E7=AE=97=E6=99=82=E8=AE=80=E5=8F=96=EF=BC=8C=E9=81=B8=E6=93=87=E9=9A=8E=E6=
-=AE=B5=E7=B5=95=E4=B8=8D=E6=B8=B2=E6=9F=93)
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D */
-const FOODS =3D [
+/* =========================================
+2. 18 種台灣常見食物資料與簡約 SVG 插畫
+(注意：熱量僅於結算時讀取，選擇階段絕不渲染)
+========================================= */
+const FOODS = [
 {
-id: 1, name: "=E7=99=BD=E9=A3=AF", kcal: 280,
-svg: `<svg viewBox=3D"0 0 80 80" fill=3D"none" stroke=3D"#4A433D"
-stroke-width=3D"2.5" stroke-linecap=3D"round" stroke-linejoin=3D"round">
-<path d=3D"M18 42 Q40 12 62 42 Z" fill=3D"#FFFFFF"/>
-<path d=3D"M14 42 H66 Q64 64 40 64 Q16 64 14 42 Z" fill=3D"#7C9A82"/>
-<path d=3D"M26 64 L28 69 H52 L54 64" fill=3D"#68846D"/>
-<path d=3D"M32 32 H34 M44 29 H46 M38 36 H40" stroke=3D"#C5BEB5"/>
+id: 1, name: "白飯", kcal: 280,
+svg: `<svg viewBox="0 0 80 80" fill="none" stroke="#4A433D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18 42 Q40 12 62 42 Z" fill="#FFFFFF"/>
+<path d="M14 42 H66 Q64 64 40 64 Q16 64 14 42 Z" fill="#7C9A82"/>
+<path d="M26 64 L28 69 H52 L54 64" fill="#68846D"/>
+<path d="M32 32 H34 M44 29 H46 M38 36 H40" stroke="#C5BEB5"/>
 </svg>`
 },
 {
-id: 2, name: "=E7=B3=99=E7=B1=B3=E9=A3=AF", kcal: 250,
-svg: `<svg viewBox=3D"0 0 80 80" fill=3D"none" stroke=3D"#4A433D"
-stroke-width=3D"2.5" stroke-linecap=3D"round" stroke-linejoin=3D"round">
-<path d=3D"M18 42 Q40 12 62 42 Z" fill=3D"#DFC7A7"/>
-<path d=3D"M14 42 H66 Q64 64 40 64 Q16 64 14 42 Z" fill=3D"#D9825B"/>
-<path d=3D"M26 64 L28 69 H52 L54 64" fill=3D"#B86B49"/>
-<path d=3D"M30 33 H33 M45 30 H48 M39 36 H42 M35 26 H37" stroke=3D"#A68B6B"/=
->
+id: 2, name: "糙米飯", kcal: 250,
+svg: `<svg viewBox="0 0 80 80" fill="none" stroke="#4A433D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18 42 Q40 12 62 42 Z" fill="#DFC7A7"/>
+<path d="M14 42 H66 Q64 64 40 64 Q16 64 14 42 Z" fill="#D9825B"/>
+<path d="M26 64 L28 69 H52 L54 64" fill="#B86B49"/>
+<path d="M30 33 H33 M45 30 H48 M39 36 H42 M35 26 H37" stroke="#A68B6B"/>
 </svg>`
 },
 {
-id: 3, name: "=E5=85=A8=E9=BA=A5=E5=90=90=E5=8F=B8", kcal: 150,
-svg: `<svg viewBox=3D"0 0 80 80" fill=3D"none" stroke=3D"#4A433D"
-stroke-width=3D"2.5" stroke-linecap=3D"round" stroke-linejoin=3D"round">
-<path d=3D"M22 22 C14 22 14 34 20 36 V62 H60 V36 C66 34 66 22 58 22 Z"
-fill=3D"#D4B08C"/>
-<path d=3D"M24 27 C19 27 19 33 24 35 V57 H56 V35 C61 33 61 27 56 27 Z"
-fill=3D"#EFE1CE" stroke=3D"none"/>
-<circle cx=3D"34" cy=3D"40" r=3D"1.5" fill=3D"#A68B6B" stroke=3D"none"/>
-<circle cx=3D"46" cy=3D"46" r=3D"1.5" fill=3D"#A68B6B" stroke=3D"none"/>
-<circle cx=3D"38" cy=3D"51" r=3D"1.3" fill=3D"#A68B6B" stroke=3D"none"/>
+id: 3, name: "全麥吐司", kcal: 150,
+svg: `<svg viewBox="0 0 80 80" fill="none" stroke="#4A433D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M22 22 C14 22 14 34 20 36 V62 H60 V36 C66 34 66 22 58 22 Z" fill="#D4B08C"/>
+<path d="M24 27 C19 27 19 33 24 35 V57 H56 V35 C61 33 61 27 56 27 Z" fill="#EFE1CE" stroke="none"/>
+<circle cx="34" cy="40" r="1.5" fill="#A68B6B" stroke="none"/>
+<circle cx="46" cy="46" r="1.5" fill="#A68B6B" stroke="none"/>
+<circle cx="38" cy="51" r="1.3" fill="#A68B6B" stroke="none"/>
 </svg>`
 },
 {
-id: 4, name: "=E8=8D=B7=E5=8C=85=E8=9B=8B", kcal: 110,
-svg: `<svg viewBox=3D"0 0 80 80" fill=3D"none" stroke=3D"#4A433D"
-stroke-width=3D"2.5" stroke-linecap=3D"round" stroke-linejoin=3D"round">
-<path d=3D"M22 44 C14 34 24 18 38 22 C48 14 66 24 62 38 C68 50 56 64 42 60
-C28 66 16 56 22 44 Z" fill=3D"#FFFFFF"/>
-<circle cx=3D"41" cy=3D"41" r=3D"13" fill=3D"#F2B857"/>
-<path d=3D"M36 36 Q40 32 45 35" stroke=3D"#FCE2B6" stroke-width=3D"2.5"/>
+id: 4, name: "荷包蛋", kcal: 110,
+svg: `<svg viewBox="0 0 80 80" fill="none" stroke="#4A433D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M22 44 C14 34 24 18 38 22 C48 14 66 24 62 38 C68 50 56 64 42 60 C28 66 16 56 22 44 Z" fill="#FFFFFF"/>
+<circle cx="41" cy="41" r="13" fill="#F2B857"/>
+<path d="M36 36 Q40 32 45 35" stroke="#FCE2B6" stroke-width="2.5"/>
 </svg>`
 },
 {
-id: 5, name: "=E7=B4=85=E7=87=92=E8=82=89", kcal: 320,
-svg: `<svg viewBox=3D"0 0 80 80" fill=3D"none" stroke=3D"#4A433D"
-stroke-width=3D"2.5" stroke-linecap=3D"round" stroke-linejoin=3D"round">
-<rect x=3D"16" y=3D"24" width=3D"48" height=3D"34" rx=3D"10" fill=3D"#B86B4=
-9"/>
-<path d=3D"M16 36 H64" stroke=3D"#F0D8C2" stroke-width=3D"5"/>
-<path d=3D"M16 47 H64" stroke=3D"#8F4C30" stroke-width=3D"4"/>
-<rect x=3D"16" y=3D"24" width=3D"48" height=3D"34" rx=3D"10" fill=3D"none"/=
->
+id: 5, name: "紅燒肉", kcal: 320,
+svg: `<svg viewBox="0 0 80 80" fill="none" stroke="#4A433D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="16" y="24" width="48" height="34" rx="10" fill="#B86B49"/>
+<path d="M16 36 H64" stroke="#F0D8C2" stroke-width="5"/>
+<path d="M16 47 H64" stroke="#8F4C30" stroke-width="4"/>
+<rect x="16" y="24" width="48" height="34" rx="10" fill="none"/>
 </svg>`
 },
 {
-id: 6, name: "=E9=A6=99=E7=85=8E=E9=9B=9E=E8=83=B8=E8=82=89", kcal: 180,
-svg: `<svg viewBox=3D"0 0 80 80" fill=3D"none" stroke=3D"#4A433D"
-stroke-width=3D"2.5" stroke-linecap=3D"round" stroke-linejoin=3D"round">
-<path d=3D"M18 46 C14 28 36 18 56 26 C68 30 66 50 52 56 C38 62 22 58 18 46 =
-Z"
-fill=3D"#E8C6A0"/>
-<path d=3D"M28 34 L34 48 M40 30 L46 46 M52 32 L56 44" stroke=3D"#B88B5E"
-stroke-width=3D"2.5"/>
+id: 6, name: "香煎雞胸肉", kcal: 180,
+svg: `<svg viewBox="0 0 80 80" fill="none" stroke="#4A433D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18 46 C14 28 36 18 56 26 C68 30 66 50 52 56 C38 62 22 58 18 46 Z" fill="#E8C6A0"/>
+<path d="M28 34 L34 48 M40 30 L46 46 M52 32 L56 44" stroke="#B88B5E" stroke-width="2.5"/>
 </svg>`
 },
 {
-id: 7, name: "=E7=82=B8=E9=9B=9E=E5=A1=8A", kcal: 290,
-svg: `<svg viewBox=3D"0 0 80 80" fill=3D"none" stroke=3D"#4A433D"
-stroke-width=3D"2.5" stroke-linecap=3D"round" stroke-linejoin=3D"round">
-<path d=3D"M14 44 C12 30 28 24 38 30 C44 36 42 52 28 54 C18 56 15 50 14 44 =
-Z"
-fill=3D"#E0A55A"/>
-<path d=3D"M36 38 C38 24 56 20 64 30 C70 40 62 56 48 54 C38 52 35 46 36 38 =
-Z"
-fill=3D"#D49548"/>
+id: 7, name: "炸雞塊", kcal: 290,
+svg: `<svg viewBox="0 0 80 80" fill="none" stroke="#4A433D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 44 C12 30 28 24 38 30 C44 36 42 52 28 54 C18 56 15 50 14 44 Z" fill="#E0A55A"/>
+<path d="M36 38 C38 24 56 20 64 30 C70 40 62 56 48 54 C38 52 35 46 36 38 Z" fill="#D49548"/>
 </svg>`
 },
 {
-id: 8, name: "=E7=87=99=E9=9D=92=E8=8F=9C", kcal: 50,
-svg: `<svg viewBox=3D"0 0 80 80" fill=3D"none" stroke=3D"#4A433D"
-stroke-width=3D"2.5" stroke-linecap=3D"round" stroke-linejoin=3D"round">
-<path d=3D"M40 62 V34" stroke=3D"#68846D" stroke-width=3D"4"/>
-<path d=3D"M40 50 C22 52 14 36 22 24 C30 16 40 28 40 38 Z" fill=3D"#7C9A82"=
-/>
-<path d=3D"M40 48 C58 50 66 34 58 22 C50 14 40 26 40 36 Z" fill=3D"#92B097"=
-/>
-<path d=3D"M26 60 Q40 66 54 60" stroke=3D"#7C9A82" stroke-width=3D"3"/>
+id: 8, name: "燙青菜", kcal: 50,
+svg: `<svg viewBox="0 0 80 80" fill="none" stroke="#4A433D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 62 V34" stroke="#68846D" stroke-width="4"/>
+<path d="M40 50 C22 52 14 36 22 24 C30 16 40 28 40 38 Z" fill="#7C9A82"/>
+<path d="M40 48 C58 50 66 34 58 22 C50 14 40 26 40 36 Z" fill="#92B097"/>
+<path d="M26 60 Q40 66 54 60" stroke="#7C9A82" stroke-width="3"/>
 </svg>`
 },
 {
-id: 9, name: "=E6=B6=BC=E6=8B=8C=E5=B0=8F=E9=BB=83=E7=93=9C", kcal: 35,
-svg: `<svg viewBox=3D"0 0 80 80" fill=3D"none" stroke=3D"#4A433D"
-stroke-width=3D"2.5" stroke-linecap=3D"round" stroke-linejoin=3D"round">
-<circle cx=3D"30" cy=3D"46" r=3D"15" fill=3D"#7C9A82"/>
-<circle cx=3D"30" cy=3D"46" r=3D"10" fill=3D"#D7E6D9" stroke=3D"none"/>
-<circle cx=3D"50" cy=3D"34" r=3D"15" fill=3D"#7C9A82"/>
-<circle cx=3D"50" cy=3D"34" r=3D"10" fill=3D"#D7E6D9" stroke=3D"none"/>
-<circle cx=3D"50" cy=3D"34" r=3D"2" fill=3D"#7C9A82" stroke=3D"none"/>
-<circle cx=3D"30" cy=3D"46" r=3D"2" fill=3D"#7C9A82" stroke=3D"none"/>
+id: 9, name: "涼拌小黃瓜", kcal: 35,
+svg: `<svg viewBox="0 0 80 80" fill="none" stroke="#4A433D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="30" cy="46" r="15" fill="#7C9A82"/>
+<circle cx="30" cy="46" r="10" fill="#D7E6D9" stroke="none"/>
+<circle cx="50" cy="34" r="15" fill="#7C9A82"/>
+<circle cx="50" cy="34" r="10" fill="#D7E6D9" stroke="none"/>
+<circle cx="50" cy="34" r="2" fill="#7C9A82" stroke="none"/>
+<circle cx="30" cy="46" r="2" fill="#7C9A82" stroke="none"/>
 </svg>`
 },
 {
-id: 10, name: "=E7=8E=89=E7=B1=B3=E6=BF=83=E6=B9=AF", kcal: 160,
-svg: `<svg viewBox=3D"0 0 80 80" fill=3D"none" stroke=3D"#4A433D"
-stroke-width=3D"2.5" stroke-linecap=3D"round" stroke-linejoin=3D"round">
-<path d=3D"M16 38 H64 Q62 62 40 62 Q18 62 16 38 Z" fill=3D"#F2ECE4"/>
-<ellipse cx=3D"40" cy=3D"38" rx=3D"24" ry=3D"8" fill=3D"#F4DC9A"/>
-<circle cx=3D"33" cy=3D"38" r=3D"2.2" fill=3D"#D99B38" stroke=3D"none"/>
-<circle cx=3D"45" cy=3D"36" r=3D"2.2" fill=3D"#D99B38" stroke=3D"none"/>
-<circle cx=3D"41" cy=3D"41" r=3D"2" fill=3D"#7C9A82" stroke=3D"none"/>
-<path d=3D"M32 24 Q30 19 32 15 M46 23 Q44 18 46 14" stroke=3D"#C5BEB5"/>
+id: 10, name: "玉米濃湯", kcal: 160,
+svg: `<svg viewBox="0 0 80 80" fill="none" stroke="#4A433D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M16 38 H64 Q62 62 40 62 Q18 62 16 38 Z" fill="#F2ECE4"/>
+<ellipse cx="40" cy="38" rx="24" ry="8" fill="#F4DC9A"/>
+<circle cx="33" cy="38" r="2.2" fill="#D99B38" stroke="none"/>
+<circle cx="45" cy="36" r="2.2" fill="#D99B38" stroke="none"/>
+<circle cx="41" cy="41" r="2" fill="#7C9A82" stroke="none"/>
+<path d="M32 24 Q30 19 32 15 M46 23 Q44 18 46 14" stroke="#C5BEB5"/>
 </svg>`
 },
 {
-id: 11, name: "=E7=82=B8=E8=96=AF=E6=A2=9D", kcal: 310,
-svg: `<svg viewBox=3D"0 0 80 80" fill=3D"none" stroke=3D"#4A433D"
-stroke-width=3D"2.5" stroke-linecap=3D"round" stroke-linejoin=3D"round">
-<rect x=3D"26" y=3D"16" width=3D"7" height=3D"28" rx=3D"2" fill=3D"#F2C864"=
-/>
-<rect x=3D"36" y=3D"12" width=3D"7" height=3D"32" rx=3D"2" fill=3D"#E8B84E"=
-/>
-<rect x=3D"47" y=3D"18" width=3D"7" height=3D"26" rx=3D"2" fill=3D"#F2C864"=
-/>
-<path d=3D"M22 36 H58 L53 64 H27 Z" fill=3D"#D9825B"/>
+id: 11, name: "炸薯條", kcal: 310,
+svg: `<svg viewBox="0 0 80 80" fill="none" stroke="#4A433D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="26" y="16" width="7" height="28" rx="2" fill="#F2C864"/>
+<rect x="36" y="12" width="7" height="32" rx="2" fill="#E8B84E"/>
+<rect x="47" y="18" width="7" height="26" rx="2" fill="#F2C864"/>
+<path d="M22 36 H58 L53 64 H27 Z" fill="#D9825B"/>
 </svg>`
 },
 {
-id: 12, name: "=E7=8F=8D=E7=8F=A0=E5=A5=B6=E8=8C=B6", kcal: 420,
-svg: `<svg viewBox=3D"0 0 80 80" fill=3D"none" stroke=3D"#4A433D"
-stroke-width=3D"2.5" stroke-linecap=3D"round" stroke-linejoin=3D"round">
-<path d=3D"M40 24 L46 10" stroke=3D"#7C9A82" stroke-width=3D"5"/>
-<path d=3D"M24 24 H56 L51 64 H29 Z" fill=3D"#DFC09E"/>
-<path d=3D"M22 24 H58" stroke=3D"#4A433D" stroke-width=3D"3"/>
-<circle cx=3D"34" cy=3D"56" r=3D"3" fill=3D"#4A433D"/>
-<circle cx=3D"42" cy=3D"58" r=3D"3" fill=3D"#4A433D"/>
-<circle cx=3D"47" cy=3D"53" r=3D"3" fill=3D"#4A433D"/>
-<circle cx=3D"38" cy=3D"50" r=3D"3" fill=3D"#4A433D"/>
+id: 12, name: "珍珠奶茶", kcal: 420,
+svg: `<svg viewBox="0 0 80 80" fill="none" stroke="#4A433D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 24 L46 10" stroke="#7C9A82" stroke-width="5"/>
+<path d="M24 24 H56 L51 64 H29 Z" fill="#DFC09E"/>
+<path d="M22 24 H58" stroke="#4A433D" stroke-width="3"/>
+<circle cx="34" cy="56" r="3" fill="#4A433D"/>
+<circle cx="42" cy="58" r="3" fill="#4A433D"/>
+<circle cx="47" cy="53" r="3" fill="#4A433D"/>
+<circle cx="38" cy="50" r="3" fill="#4A433D"/>
 </svg>`
 },
 {
-id: 13, name: "=E7=84=A1=E7=B3=96=E7=B6=A0=E8=8C=B6", kcal: 0,
-svg: `<svg viewBox=3D"0 0 80 80" fill=3D"none" stroke=3D"#4A433D"
-stroke-width=3D"2.5" stroke-linecap=3D"round" stroke-linejoin=3D"round">
-<path d=3D"M25 22 H55 L50 62 H30 Z" fill=3D"#D4E3D0"/>
-<path d=3D"M27 32 H53" stroke=3D"#7C9A82" stroke-width=3D"2"/>
-<path d=3D"M36 46 C36 39 45 36 46 43 C47 49 40 52 36 46 Z" fill=3D"#7C9A82"
-stroke=3D"none"/>
+id: 13, name: "無糖綠茶", kcal: 0,
+svg: `<svg viewBox="0 0 80 80" fill="none" stroke="#4A433D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M25 22 H55 L50 62 H30 Z" fill="#D4E3D0"/>
+<path d="M27 32 H53" stroke="#7C9A82" stroke-width="2"/>
+<path d="M36 46 C36 39 45 36 46 43 C47 49 40 52 36 46 Z" fill="#7C9A82" stroke="none"/>
 </svg>`
 },
 {
-id: 14, name: "=E8=98=8B=E6=9E=9C", kcal: 95,
-svg: `<svg viewBox=3D"0 0 80 80" fill=3D"none" stroke=3D"#4A433D"
-stroke-width=3D"2.5" stroke-linecap=3D"round" stroke-linejoin=3D"round">
-<path d=3D"M40 24 Q42 14 48 14" stroke=3D"#6E5849" stroke-width=3D"3"/>
-<path d=3D"M42 20 Q52 14 54 22 Q46 26 42 20 Z" fill=3D"#7C9A82"/>
-<path d=3D"M40 26 C26 18 16 32 18 46 C20 62 32 66 40 60 C48 66 60 62 62 46
-C64 32 54 18 40 26 Z" fill=3D"#D9825B"/>
-<path d=3D"M28 34 Q25 40 27 46" stroke=3D"#F4C7B2" stroke-width=3D"2.5"/>
+id: 14, name: "蘋果", kcal: 95,
+svg: `<svg viewBox="0 0 80 80" fill="none" stroke="#4A433D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 24 Q42 14 48 14" stroke="#6E5849" stroke-width="3"/>
+<path d="M42 20 Q52 14 54 22 Q46 26 42 20 Z" fill="#7C9A82"/>
+<path d="M40 26 C26 18 16 32 18 46 C20 62 32 66 40 60 C48 66 60 62 62 46 C64 32 54 18 40 26 Z" fill="#D9825B"/>
+<path d="M28 34 Q25 40 27 46" stroke="#F4C7B2" stroke-width="2.5"/>
 </svg>`
 },
 {
-id: 15, name: "=E9=A6=99=E8=95=89", kcal: 105,
-svg: `<svg viewBox=3D"0 0 80 80" fill=3D"none" stroke=3D"#4A433D"
-stroke-width=3D"2.5" stroke-linecap=3D"round" stroke-linejoin=3D"round">
-<path d=3D"M24 58 C44 64 62 46 58 20 L52 18 C52 38 40 50 22 48 Z"
-fill=3D"#F2D16B"/>
-<path d=3D"M55 18 L57 14" stroke=3D"#6E5849" stroke-width=3D"3"/>
+id: 15, name: "香蕉", kcal: 105,
+svg: `<svg viewBox="0 0 80 80" fill="none" stroke="#4A433D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24 58 C44 64 62 46 58 20 L52 18 C52 38 40 50 22 48 Z" fill="#F2D16B"/>
+<path d="M55 18 L57 14" stroke="#6E5849" stroke-width="3"/>
 </svg>`
 },
 {
-id: 16, name: "=E8=8A=AD=E6=A8=82", kcal: 70,
-svg: `<svg viewBox=3D"0 0 80 80" fill=3D"none" stroke=3D"#4A433D"
-stroke-width=3D"2.5" stroke-linecap=3D"round" stroke-linejoin=3D"round">
-<path d=3D"M40 20 V13" stroke=3D"#6E5849" stroke-width=3D"3"/>
-<path d=3D"M40 18 C22 20 16 38 22 52 C28 64 52 64 58 52 C64 38 58 20 40 18 =
-Z"
-fill=3D"#9CB89D"/>
-<path d=3D"M28 34 Q26 42 30 48" stroke=3D"#D5E6D6" stroke-width=3D"2.5"/>
+id: 16, name: "芭樂", kcal: 70,
+svg: `<svg viewBox="0 0 80 80" fill="none" stroke="#4A433D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 20 V13" stroke="#6E5849" stroke-width="3"/>
+<path d="M40 18 C22 20 16 38 22 52 C28 64 52 64 58 52 C64 38 58 20 40 18 Z" fill="#9CB89D"/>
+<path d="M28 34 Q26 42 30 48" stroke="#D5E6D6" stroke-width="2.5"/>
 </svg>`
 },
 {
-id: 17, name: "=E8=8D=89=E8=8E=93", kcal: 50,
-svg: `<svg viewBox=3D"0 0 80 80" fill=3D"none" stroke=3D"#4A433D"
-stroke-width=3D"2.5" stroke-linecap=3D"round" stroke-linejoin=3D"round">
-<path d=3D"M22 30 C20 50 32 64 40 66 C48 64 60 50 58 30 Z" fill=3D"#D97B73"=
-/>
-<path d=3D"M24 28 L32 22 L40 28 L48 22 L56 28 L48 34 L40 30 L32 34 Z"
-fill=3D"#7C9A82"/>
-<circle cx=3D"34" cy=3D"40" r=3D"1.4" fill=3D"#F8E2DF" stroke=3D"none"/>
-<circle cx=3D"46" cy=3D"40" r=3D"1.4" fill=3D"#F8E2DF" stroke=3D"none"/>
-<circle cx=3D"40" cy=3D"48" r=3D"1.4" fill=3D"#F8E2DF" stroke=3D"none"/>
-<circle cx=3D"34" cy=3D"54" r=3D"1.4" fill=3D"#F8E2DF" stroke=3D"none"/>
-<circle cx=3D"46" cy=3D"54" r=3D"1.4" fill=3D"#F8E2DF" stroke=3D"none"/>
+id: 17, name: "草莓", kcal: 50,
+svg: `<svg viewBox="0 0 80 80" fill="none" stroke="#4A433D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M22 30 C20 50 32 64 40 66 C48 64 60 50 58 30 Z" fill="#D97B73"/>
+<path d="M24 28 L32 22 L40 28 L48 22 L56 28 L48 34 L40 30 L32 34 Z" fill="#7C9A82"/>
+<circle cx="34" cy="40" r="1.4" fill="#F8E2DF" stroke="none"/>
+<circle cx="46" cy="40" r="1.4" fill="#F8E2DF" stroke="none"/>
+<circle cx="40" cy="48" r="1.4" fill="#F8E2DF" stroke="none"/>
+<circle cx="34" cy="54" r="1.4" fill="#F8E2DF" stroke="none"/>
+<circle cx="46" cy="54" r="1.4" fill="#F8E2DF" stroke="none"/>
 </svg>`
 },
 {
-id: 18, name: "=E5=A0=85=E6=9E=9C", kcal: 170,
-svg: `<svg viewBox=3D"0 0 80 80" fill=3D"none" stroke=3D"#4A433D"
-stroke-width=3D"2.5" stroke-linecap=3D"round" stroke-linejoin=3D"round">
-<path d=3D"M20 48 C18 32 34 22 40 36 C44 46 32 60 20 48 Z" fill=3D"#C49A6C"=
-/>
-<path d=3D"M40 50 C40 32 58 24 62 40 C64 52 50 62 40 50 Z" fill=3D"#A67C52"=
-/>
+id: 18, name: "堅果", kcal: 170,
+svg: `<svg viewBox="0 0 80 80" fill="none" stroke="#4A433D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 48 C18 32 34 22 40 36 C44 46 32 60 20 48 Z" fill="#C49A6C"/>
+<path d="M40 50 C40 32 58 24 62 40 C64 52 50 62 40 50 Z" fill="#A67C52"/>
 </svg>`
 }
 ];
 
-/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D
-3. =E5=8F=AF=E6=84=9B=E5=8B=95=E7=89=A9=E4=BA=BA=E6=A0=BC=E8=B3=87=E6=96=99=
- (=E7=84=A1=E6=AD=A7=E8=A6=96=E8=81=AF=E6=83=B3=EF=BC=8C=E9=99=84=E7=B0=A1=
-=E7=B4=84 SVG)
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D */
-const ANIMAL_PERSONAS =3D {
+/* =========================================
+3. 可愛動物人格資料 (無歧視聯想，附簡約 SVG)
+========================================= */
+const ANIMAL_PERSONAS = {
 capybara: {
-name: "=E6=B0=B4=E8=B1=9A",
-subtitle: "=E6=83=85=E7=B7=92=E7=A9=A9=E5=AE=9A=E3=80=81=E7=AF=80=E5=A5=8F=
-=E5=89=9B=E5=89=9B=E5=A5=BD=E7=9A=84=E5=B9=B3=E8=A1=A1=E5=A4=A7=E5=B8=AB",
-desc: "=E4=BD=A0=E5=B0=8D=E9=A3=9F=E7=89=A9=E6=9C=89=E8=91=97=E6=BA=AB=E5=
-=92=8C=E8=80=8C=E7=A9=A9=E5=AE=9A=E7=9A=84=E7=9B=B4=E8=A6=BA=EF=BC=8C=E4=B8=
-=8D=E6=9C=83=E9=81=8E=E5=BA=A6=E5=A3=93=E6=8A=91=EF=BC=8C=E4=B9=9F=E4=B8=8D=
-=E5=AE=B9=E6=98=93=E5=A4=B1=E6=8E=A7=E3=80=82=E5=B0=B1=E5=83=8F=E6=B3=A1=E5=
-=9C=A8=E6=9A=96=E5=91=BC=E5=91=BC=E6=BA=AB=E6=B3=89=E8=A3=A1=E7=9A=84=E6=B0=
-=B4=E8=B1=9A=E4=B8=80=E6=A8=A3=EF=BC=8C=E5=87=A1=E4=BA=8B=E8=BF=BD=E6=B1=82=
-=E6=9C=80=E8=88=92=E6=9C=8D=E7=9A=84=E5=B9=B3=E8=A1=A1=E7=8B=80=E6=85=8B=E3=
-=80=82",
-advice: "=E7=B9=BC=E7=BA=8C=E4=BF=9D=E6=8C=81=E9=80=99=E4=BB=BD=E8=87=AA=E5=
-=9C=A8=E5=8F=88=E5=9D=87=E8=A1=A1=E7=9A=84=E6=AD=A5=E8=AA=BF=EF=BC=8C=E5=81=
-=B6=E7=88=BE=E6=90=AD=E9=85=8D=E4=B8=8D=E5=90=8C=E9=A1=8F=E8=89=B2=E7=9A=84=
-=E6=96=B0=E9=AE=AE=E8=94=AC=E6=9E=9C=EF=BC=8C=E5=B0=B1=E8=83=BD=E8=AE=93=E6=
-=AF=8F=E4=B8=80=E9=A4=90=E9=83=BD=E6=97=A2=E6=BB=BF=E8=B6=B3=E5=8F=88=E8=BC=
-=95=E7=9B=88=E3=80=82",
-svg: `<svg viewBox=3D"0 0 120 120" fill=3D"none" stroke=3D"#4A433D"
-stroke-width=3D"3.5" stroke-linecap=3D"round" stroke-linejoin=3D"round">
-<rect x=3D"26" y=3D"36" width=3D"68" height=3D"56" rx=3D"26" fill=3D"#E8D8C=
-8"/>
-<ellipse cx=3D"42" cy=3D"36" rx=3D"7" ry=3D"10" fill=3D"#E8D8C8"/>
-<ellipse cx=3D"78" cy=3D"36" rx=3D"7" ry=3D"10" fill=3D"#E8D8C8"/>
-<path d=3D"M42 58 H50 M70 58 H78"/>
-<ellipse cx=3D"60" cy=3D"72" rx=3D"14" ry=3D"10" fill=3D"#D4BEAA"/>
-<circle cx=3D"55" cy=3D"70" r=3D"2" fill=3D"#4A433D"/>
-<circle cx=3D"65" cy=3D"70" r=3D"2" fill=3D"#4A433D"/>
-<path d=3D"M60 74 V79"/>
-<circle cx=3D"60" cy=3D"26" r=3D"7" fill=3D"#D9825B" stroke-width=3D"3"/>
+name: "水豚",
+subtitle: "情緒穩定、節奏剛剛好的平衡大師",
+desc: "你對食物有著溫和而穩定的直覺，不會過度壓抑，也不容易失控。就像泡在暖呼呼溫泉裡的水豚一樣，凡事追求最舒服的平衡狀態。",
+advice: "繼續保持這份自在又均衡的步調，偶爾搭配不同顏色的新鮮蔬果，就能讓每一餐都既滿足又輕盈。",
+svg: `<svg viewBox="0 0 120 120" fill="none" stroke="#4A433D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="26" y="36" width="68" height="56" rx="26" fill="#E8D8C8"/>
+<ellipse cx="42" cy="36" rx="7" ry="10" fill="#E8D8C8"/>
+<ellipse cx="78" cy="36" rx="7" ry="10" fill="#E8D8C8"/>
+<path d="M42 58 H50 M70 58 H78"/>
+<ellipse cx="60" cy="72" rx="14" ry="10" fill="#D4BEAA"/>
+<circle cx="55" cy="70" r="2" fill="#4A433D"/>
+<circle cx="65" cy="70" r="2" fill="#4A433D"/>
+<path d="M60 74 V79"/>
+<circle cx="60" cy="26" r="7" fill="#D9825B" stroke-width="3"/>
 </svg>`
 },
 shiba: {
-name: "=E6=9F=B4=E7=8A=AC",
-subtitle: "=E6=B4=BB=E5=8A=9B=E6=BB=BF=E6=BB=BF=E3=80=81=E6=A8=82=E8=A7=80=
-=E4=BA=AB=E5=8F=97=E6=AF=8F=E4=B8=80=E9=A4=90=E7=9A=84=E6=8E=A2=E7=B4=A2=E8=
-=80=85",
-desc: "=E4=BD=A0=E5=B0=8D=E7=94=9F=E6=B4=BB=E5=85=85=E6=BB=BF=E7=86=B1=E6=
-=83=85=EF=BC=8C=E7=9C=8B=E5=88=B0=E5=96=9C=E6=AD=A1=E7=9A=84=E9=A3=9F=E7=89=
-=A9=E7=B8=BD=E6=9C=83=E7=9C=BC=E7=9D=9B=E7=99=BC=E4=BA=AE=EF=BC=81=E9=9B=96=
-=E7=84=B6=E5=81=B6=E7=88=BE=E6=9C=83=E7=A8=8D=E5=BE=AE=E8=B1=90=E7=9B=9B=E4=
-=BA=86=E4=B8=80=E9=BB=9E=EF=BC=8C=E4=BD=86=E4=BD=A0=E7=9A=84=E5=BF=AB=E6=A8=
-=82=E8=83=BD=E9=87=8F=E6=9C=80=E5=85=B7=E6=84=9F=E6=9F=93=E5=8A=9B=EF=BC=8C=
-=E7=B8=BD=E8=83=BD=E6=8A=8A=E6=AF=8F=E4=B8=80=E9=A4=90=E9=83=BD=E5=90=83=E5=
-=BE=97=E5=BE=88=E6=9C=89=E5=B9=B8=E7=A6=8F=E6=84=9F=E3=80=82",
-advice: "=E6=8C=91=E9=81=B8=E5=96=9C=E6=AD=A1=E7=9A=84=E6=96=99=E7=90=86=E6=
-=99=82=EF=BC=8C=E5=8F=AF=E4=BB=A5=E8=A9=A6=E8=91=97=E5=85=88=E6=94=BE=E9=80=
-=B2=E4=B8=80=E6=A8=A3=E8=94=AC=E8=8F=9C=E6=88=96=E7=84=A1=E7=B3=96=E7=B6=A0=
-=E8=8C=B6=EF=BC=8C=E5=B0=B1=E8=83=BD=E5=90=8C=E6=99=82=E6=93=81=E6=9C=89=E6=
-=BB=BF=E8=B6=B3=E6=84=9F=E8=88=87=E6=B8=85=E7=88=BD=E6=84=9F=E5=96=94=E3=80=
-=82",
-svg: `<svg viewBox=3D"0 0 120 120" fill=3D"none" stroke=3D"#4A433D"
-stroke-width=3D"3.5" stroke-linecap=3D"round" stroke-linejoin=3D"round">
-<path d=3D"M30 48 L24 22 L48 34" fill=3D"#D9825B"/>
-<path d=3D"M90 48 L96 22 L72 34" fill=3D"#D9825B"/>
-<circle cx=3D"60" cy=3D"62" r=3D"34" fill=3D"#D9825B"/>
-<path d=3D"M32 68 Q60 98 88 68 Q78 56 60 66 Q42 56 32 68 Z" fill=3D"#FAF6F0=
-"
-stroke=3D"none"/>
-<circle cx=3D"46" cy=3D"54" r=3D"3.5" fill=3D"#4A433D"/>
-<circle cx=3D"74" cy=3D"54" r=3D"3.5" fill=3D"#4A433D"/>
-<ellipse cx=3D"44" cy=3D"44" rx=3D"4" ry=3D"2.5" fill=3D"#FAF6F0" stroke=3D=
-"none"/>
-<ellipse cx=3D"76" cy=3D"44" rx=3D"4" ry=3D"2.5" fill=3D"#FAF6F0" stroke=3D=
-"none"/>
-<ellipse cx=3D"60" cy=3D"66" rx=3D"5" ry=3D"3.5" fill=3D"#4A433D"/>
-<path d=3D"M53 74 Q60 80 67 74"/>
+name: "柴犬",
+subtitle: "活力滿滿、樂觀享受每一餐的探索者",
+desc: "你對生活充滿熱情，看到喜歡的食物總會眼睛發亮！雖然偶爾會稍微豐盛了一點，但你的快樂能量最具感染力，總能把每一餐都吃得很有幸福感。",
+advice: "挑選喜歡的料理時，可以試著先放進一樣蔬菜或無糖綠茶，就能同時擁有滿足感與清爽感喔。",
+svg: `<svg viewBox="0 0 120 120" fill="none" stroke="#4A433D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M30 48 L24 22 L48 34" fill="#D9825B"/>
+<path d="M90 48 L96 22 L72 34" fill="#D9825B"/>
+<circle cx="60" cy="62" r="34" fill="#D9825B"/>
+<path d="M32 68 Q60 98 88 68 Q78 56 60 66 Q42 56 32 68 Z" fill="#FAF6F0" stroke="none"/>
+<circle cx="46" cy="54" r="3.5" fill="#4A433D"/>
+<circle cx="74" cy="54" r="3.5" fill="#4A433D"/>
+<ellipse cx="44" cy="44" rx="4" ry="2.5" fill="#FAF6F0" stroke="none"/>
+<ellipse cx="76" cy="44" rx="4" ry="2.5" fill="#FAF6F0" stroke="none"/>
+<ellipse cx="60" cy="66" rx="5" ry="3.5" fill="#4A433D"/>
+<path d="M53 74 Q60 80 67 74"/>
 </svg>`
 },
 cat: {
-name: "=E8=B2=93=E5=92=AA",
-subtitle: "=E5=84=AA=E9=9B=85=E6=8C=91=E5=98=B4=E3=80=81=E9=87=8D=E8=A6=96=
-=E8=B3=AA=E6=84=9F=E7=9A=84=E8=BC=95=E7=9B=88=E7=94=9F=E6=B4=BB=E5=AE=B6",
-desc: "=E4=BD=A0=E5=83=8F=E8=B2=93=E5=92=AA=E4=B8=80=E6=A8=A3=E6=9C=89=E8=
-=87=AA=E5=B7=B1=E7=9A=84=E5=93=81=E5=91=B3=E8=88=87=E6=AD=A5=E8=AA=BF=EF=BC=
-=8C=E9=87=8D=E8=A6=96=E6=B8=85=E7=88=BD=E5=BA=A6=E8=88=87=E8=B3=AA=E6=84=9F=
-=EF=BC=8C=E5=B8=B8=E5=B8=B8=E4=B8=8D=E7=9F=A5=E4=B8=8D=E8=A6=BA=E5=B0=B1=E9=
-=81=B8=E5=87=BA=E6=AF=94=E7=9B=AE=E6=A8=99=E6=9B=B4=E8=BC=95=E7=9B=88=E7=9A=
-=84=E7=B5=84=E5=90=88=EF=BC=8C=E6=98=AF=E5=80=8B=E5=BE=88=E6=87=82=E5=BE=97=
-=E7=85=A7=E9=A1=A7=E7=B4=B0=E7=AF=80=E7=9A=84=E5=B0=8F=E5=8B=95=E7=89=A9=E3=
-=80=82",
-advice: "=E5=9C=A8=E7=B6=AD=E6=8C=81=E5=84=AA=E9=9B=85=E8=88=87=E6=B8=85=E7=
-=88=BD=E7=9A=84=E5=90=8C=E6=99=82=EF=BC=8C=E8=A8=98=E5=BE=97=E9=81=A9=E6=99=
-=82=E8=A3=9C=E5=85=85=E8=B6=B3=E5=A4=A0=E7=9A=84=E4=B8=BB=E9=A3=9F=E8=88=87=
-=E8=9B=8B=E7=99=BD=E8=B3=AA=EF=BC=8C=E6=89=8D=E8=83=BD=E4=BF=9D=E6=9C=89=E6=
-=BB=BF=E6=BB=BF=E7=9A=84=E7=B2=BE=E7=A5=9E=E3=80=82",
-svg: `<svg viewBox=3D"0 0 120 120" fill=3D"none" stroke=3D"#4A433D"
-stroke-width=3D"3.5" stroke-linecap=3D"round" stroke-linejoin=3D"round">
-<path d=3D"M28 52 L32 22 L54 38" fill=3D"#EBE3D8"/>
-<path d=3D"M92 52 L88 22 L66 38" fill=3D"#EBE3D8"/>
-<ellipse cx=3D"60" cy=3D"64" rx=3D"34" ry=3D"29" fill=3D"#EBE3D8"/>
-<circle cx=3D"46" cy=3D"58" r=3D"3.2" fill=3D"#4A433D"/>
-<circle cx=3D"74" cy=3D"58" r=3D"3.2" fill=3D"#4A433D"/>
-<path d=3D"M56 66 L64 66 L60 70 Z" fill=3D"#D9825B"/>
-<path d=3D"M60 70 Q55 76 50 72 M60 70 Q65 76 70 72"/>
-<path d=3D"M22 60 L36 62 M20 68 H35 M98 60 L84 62 M100 68 H85"/>
+name: "貓咪",
+subtitle: "優雅挑嘴、重視質感的輕盈生活家",
+desc: "你像貓咪一樣有自己的品味與步調，重視清爽度與質感，常常不知不覺就選出比目標更輕盈的組合，是個很懂得照顧細節的小動物。",
+advice: "在維持優雅與清爽的同時，記得適時補充足夠的主食與蛋白質，才能保有滿滿的精神。",
+svg: `<svg viewBox="0 0 120 120" fill="none" stroke="#4A433D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M28 52 L32 22 L54 38" fill="#EBE3D8"/>
+<path d="M92 52 L88 22 L66 38" fill="#EBE3D8"/>
+<ellipse cx="60" cy="64" rx="34" ry="29" fill="#EBE3D8"/>
+<circle cx="46" cy="58" r="3.2" fill="#4A433D"/>
+<circle cx="74" cy="58" r="3.2" fill="#4A433D"/>
+<path d="M56 66 L64 66 L60 70 Z" fill="#D9825B"/>
+<path d="M60 70 Q55 76 50 72 M60 70 Q65 76 70 72"/>
+<path d="M22 60 L36 62 M20 68 H35 M98 60 L84 62 M100 68 H85"/>
 </svg>`
 },
 hamster: {
-name: "=E5=80=89=E9=BC=A0",
-subtitle: "=E6=8A=8A=E5=96=9C=E6=AD=A1=E7=9A=84=E7=BE=8E=E5=91=B3=E9=80=9A=
-=E9=80=9A=E8=A3=9D=E6=BB=BF=E8=87=89=E9=A0=B0=E7=9A=84=E5=8F=AF=E6=84=9B=E6=
-=94=B6=E8=97=8F=E5=AE=B6",
-desc: "=E4=BD=A0=E9=81=B8=E9=A4=90=E6=99=82=E5=B8=B6=E8=91=97=E6=BB=BF=E6=
-=BB=BF=E7=9A=84=E5=B9=B8=E7=A6=8F=E6=84=9F=E8=88=87=E5=A5=BD=E5=A5=87=E5=BF=
-=83=EF=BC=8C=E4=B8=8D=E7=9F=A5=E4=B8=8D=E8=A6=BA=E5=B0=B1=E6=8A=8A=E5=96=9C=
-=E6=AD=A1=E7=9A=84=E9=BB=9E=E5=BF=83=E8=88=87=E4=B8=BB=E9=A3=9F=E9=83=BD=E8=
-=A3=9D=E9=80=B2=E9=A4=90=E7=9B=A4=EF=BC=8C=E5=83=8F=E6=A5=B5=E4=BA=86=E4=B8=
-=80=E8=87=89=E6=BB=BF=E8=B6=B3=E5=9C=B0=E6=94=B6=E8=97=8F=E7=BE=8E=E5=91=B3=
-=E7=9A=84=E5=B0=8F=E5=80=89=E9=BC=A0=E3=80=82",
-advice: "=E4=B8=8B=E6=AC=A1=E8=A9=A6=E8=91=97=E7=94=A8=E3=80=8C=E5=85=A9=E6=
-=A8=A3=E6=9C=80=E5=96=9C=E6=AD=A1=E7=9A=84=E7=BE=8E=E5=91=B3=EF=BC=8B=E4=B8=
-=89=E6=A8=A3=E6=B8=85=E7=88=BD=E9=85=8D=E8=8F=9C=E3=80=8D=E7=9A=84=E6=90=AD=
-=E9=85=8D=E6=B3=95=EF=BC=8C=E6=97=A2=E8=83=BD=E4=BA=AB=E5=8F=97=E5=BF=AB=E6=
-=A8=82=EF=BC=8C=E4=B9=9F=E8=83=BD=E6=9B=B4=E5=AE=B9=E6=98=93=E6=8E=A5=E8=BF=
-=91=E7=9B=AE=E6=A8=99=E3=80=82",
-svg: `<svg viewBox=3D"0 0 120 120" fill=3D"none" stroke=3D"#4A433D"
-stroke-width=3D"3.5" stroke-linecap=3D"round" stroke-linejoin=3D"round">
-<circle cx=3D"34" cy=3D"36" r=3D"10" fill=3D"#E6C9A8"/>
-<circle cx=3D"86" cy=3D"36" r=3D"10" fill=3D"#E6C9A8"/>
-<ellipse cx=3D"60" cy=3D"64" rx=3D"38" ry=3D"30" fill=3D"#E6C9A8"/>
-<circle cx=3D"38" cy=3D"68" r=3D"10" fill=3D"#FAEDE7" stroke=3D"none"/>
-<circle cx=3D"82" cy=3D"68" r=3D"10" fill=3D"#FAEDE7" stroke=3D"none"/>
-<circle cx=3D"46" cy=3D"56" r=3D"3.5" fill=3D"#4A433D"/>
-<circle cx=3D"74" cy=3D"56" r=3D"3.5" fill=3D"#4A433D"/>
-<circle cx=3D"60" cy=3D"64" r=3D"3" fill=3D"#D9825B"/>
-<path d=3D"M55 71 Q60 75 65 71"/>
+name: "倉鼠",
+subtitle: "把喜歡的美味通通裝滿臉頰的可愛收藏家",
+desc: "你選餐時帶著滿滿的幸福感與好奇心，不知不覺就把喜歡的點心與主食都裝進餐盤，像極了一臉滿足地收藏美味的小倉鼠。",
+advice: "下次試著用「兩樣最喜歡的美味＋三樣清爽配菜」的搭配法，既能享受快樂，也能更容易接近目標。",
+svg: `<svg viewBox="0 0 120 120" fill="none" stroke="#4A433D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="34" cy="36" r="10" fill="#E6C9A8"/>
+<circle cx="86" cy="36" r="10" fill="#E6C9A8"/>
+<ellipse cx="60" cy="64" rx="38" ry="30" fill="#E6C9A8"/>
+<circle cx="38" cy="68" r="10" fill="#FAEDE7" stroke="none"/>
+<circle cx="82" cy="68" r="10" fill="#FAEDE7" stroke="none"/>
+<circle cx="46" cy="56" r="3.5" fill="#4A433D"/>
+<circle cx="74" cy="56" r="3.5" fill="#4A433D"/>
+<circle cx="60" cy="64" r="3" fill="#D9825B"/>
+<path d="M55 71 Q60 75 65 71"/>
 </svg>`
 },
 redpanda: {
-name: "=E7=B4=85=E7=86=8A=E8=B2=93",
-subtitle: "=E6=BA=AB=E6=9F=94=E7=B4=B0=E8=86=A9=E3=80=81=E5=96=9C=E6=AD=A1=
-=E7=95=99=E4=B8=80=E9=BB=9E=E9=A4=98=E8=A3=95=E7=9A=84=E6=A3=AE=E6=9E=97=E7=
-=B3=BB=E6=97=85=E4=BA=BA",
-desc: "=E4=BD=A0=E7=9A=84=E5=80=8B=E6=80=A7=E6=BA=AB=E5=92=8C=E9=AB=94=E8=
-=B2=BC=EF=BC=8C=E5=81=9A=E9=81=B8=E6=93=87=E6=99=82=E7=BF=92=E6=85=A3=E7=95=
-=99=E4=B8=80=E4=BA=9B=E7=A9=BA=E9=96=93=E8=88=87=E9=A4=98=E8=A3=95=EF=BC=8C=
-=E5=81=8F=E5=A5=BD=E6=B8=85=E7=88=BD=E7=84=A1=E8=B2=A0=E6=93=94=E7=9A=84=E7=
-=B5=84=E5=90=88=EF=BC=8C=E6=98=AF=E9=82=A3=E7=A8=AE=E8=AE=93=E4=BA=BA=E7=9B=
-=B8=E8=99=95=E8=B5=B7=E4=BE=86=E7=89=B9=E5=88=A5=E5=AE=89=E5=BF=83=E7=9A=84=
-=E5=B0=8F=E5=8B=95=E7=89=A9=E3=80=82",
-advice: "=E4=B8=8D=E7=94=A8=E6=93=94=E5=BF=83=E5=A4=9A=E4=B8=80=E9=BB=9E=E9=
-=BB=9E=E8=83=BD=E9=87=8F=EF=BC=8C=E5=81=B6=E7=88=BE=E6=94=BE=E5=BF=83=E6=8A=
-=8A=E5=A0=85=E6=9E=9C=E3=80=81=E7=99=BD=E9=A3=AF=E6=88=96=E6=B0=B4=E6=9E=9C=
-=E6=94=BE=E9=80=B2=E9=A4=90=E7=9B=A4=EF=BC=8C=E6=9C=83=E8=AE=93=E6=95=B4=E5=
-=80=8B=E4=BA=BA=E6=9B=B4=E6=9C=89=E6=B4=BB=E5=8A=9B=E3=80=82",
-svg: `<svg viewBox=3D"0 0 120 120" fill=3D"none" stroke=3D"#4A433D"
-stroke-width=3D"3.5" stroke-linecap=3D"round" stroke-linejoin=3D"round">
-<circle cx=3D"30" cy=3D"36" r=3D"12" fill=3D"#D9825B"/>
-<circle cx=3D"90" cy=3D"36" r=3D"12" fill=3D"#D9825B"/>
-<ellipse cx=3D"60" cy=3D"64" rx=3D"34" ry=3D"29" fill=3D"#D9825B"/>
-<ellipse cx=3D"44" cy=3D"56" rx=3D"9" ry=3D"7" fill=3D"#FAF6F0" stroke=3D"n=
-one"/>
-<ellipse cx=3D"76" cy=3D"56" rx=3D"9" ry=3D"7" fill=3D"#FAF6F0" stroke=3D"n=
-one"/>
-<circle cx=3D"46" cy=3D"56" r=3D"3" fill=3D"#4A433D"/>
-<circle cx=3D"74" cy=3D"56" r=3D"3" fill=3D"#4A433D"/>
-<ellipse cx=3D"60" cy=3D"70" rx=3D"11" ry=3D"8" fill=3D"#FAF6F0" stroke=3D"=
-none"/>
-<circle cx=3D"60" cy=3D"67" r=3D"3.2" fill=3D"#4A433D"/>
-<path d=3D"M55 73 Q60 77 65 73"/>
+name: "紅熊貓",
+subtitle: "溫柔細膩、喜歡留一點餘裕的森林系旅人",
+desc: "你的個性溫和體貼，做選擇時習慣留一些空間與餘裕，偏好清爽無負擔的組合，是那種讓人相處起來特別安心的小動物。",
+advice: "不用擔心多一點點能量，偶爾放心把堅果、白飯或水果放進餐盤，會讓整個人更有活力。",
+svg: `<svg viewBox="0 0 120 120" fill="none" stroke="#4A433D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="30" cy="36" r="12" fill="#D9825B"/>
+<circle cx="90" cy="36" r="12" fill="#D9825B"/>
+<ellipse cx="60" cy="64" rx="34" ry="29" fill="#D9825B"/>
+<ellipse cx="44" cy="56" rx="9" ry="7" fill="#FAF6F0" stroke="none"/>
+<ellipse cx="76" cy="56" rx="9" ry="7" fill="#FAF6F0" stroke="none"/>
+<circle cx="46" cy="56" r="3" fill="#4A433D"/>
+<circle cx="74" cy="56" r="3" fill="#4A433D"/>
+<ellipse cx="60" cy="70" rx="11" ry="8" fill="#FAF6F0" stroke="none"/>
+<circle cx="60" cy="67" r="3.2" fill="#4A433D"/>
+<path d="M55 73 Q60 77 65 73"/>
 </svg>`
 }
 };
 
-/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D
-4. =E9=81=8A=E6=88=B2=E7=8B=80=E6=85=8B=E8=88=87 DOM =E5=85=83=E7=B4=A0
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D */
-let currentRoundIndex =3D 0; // 0, 1, 2
-let selectedFoodIds =3D []; // =E5=B7=B2=E6=94=BE=E5=85=A5=E9=A4=90=E7=9B=
-=A4=E7=9A=84=E9=A3=9F=E6=9D=90 ID
-let roundHistory =3D []; // =E4=B8=89=E5=B1=80=E7=B5=90=E6=9E=9C=E7=B4=80=
-=E9=8C=84
+/* =========================================
+4. 遊戲狀態與 DOM 元素
+========================================= */
+let currentRoundIndex = 0; // 0, 1, 2
+let selectedFoodIds = []; // 已放入餐盤的食材 ID
+let roundHistory = []; // 三局結果紀錄
 
-const startScreen =3D document.getElementById("start-screen");
-const gameScreen =3D document.getElementById("game-screen");
-const roundResultScreen =3D document.getElementById("round-result-screen");
-const finalScreen =3D document.getElementById("final-screen");
+const startScreen = document.getElementById("start-screen");
+const gameScreen = document.getElementById("game-screen");
+const roundResultScreen = document.getElementById("round-result-screen");
+const finalScreen = document.getElementById("final-screen");
 
-const roundPill =3D document.getElementById("round-pill");
-const targetPill =3D document.getElementById("target-pill");
-const foodGridEl =3D document.getElementById("food-grid");
-const plateSlotsEl =3D document.getElementById("plate-slots");
-const selectedCountEl =3D document.getElementById("selected-count");
-const btnSubmit =3D document.getElementById("btn-submit");
-const toastEl =3D document.getElementById("toast");
+const roundPill = document.getElementById("round-pill");
+const targetPill = document.getElementById("target-pill");
+const foodGridEl = document.getElementById("food-grid");
+const plateSlotsEl = document.getElementById("plate-slots");
+const selectedCountEl = document.getElementById("selected-count");
+const btnSubmit = document.getElementById("btn-submit");
+const toastEl = document.getElementById("toast");
 
-/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D
-5. =E6=A0=B8=E5=BF=83=E5=87=BD=E5=BC=8F
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D */
+/* =========================================
+5. 核心函式
+========================================= */
 function showScreen(target) {
-[startScreen, gameScreen, roundResultScreen, finalScreen].forEach(el =3D> {
+[startScreen, gameScreen, roundResultScreen, finalScreen].forEach(el => {
 el.classList.add("hidden");
 });
 target.classList.remove("hidden");
 window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
-let toastTimer =3D null;
+let toastTimer = null;
 function showToast(msg) {
-toastEl.textContent =3D msg;
+toastEl.textContent = msg;
 toastEl.classList.add("show");
 clearTimeout(toastTimer);
-toastTimer =3D setTimeout(() =3D> toastEl.classList.remove("show"), 2000);
+toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2000);
 }
 
 function startGame() {
-currentRoundIndex =3D 0;
-roundHistory =3D [];
+currentRoundIndex = 0;
+roundHistory = [];
 startRound();
 }
 
 function startRound() {
-selectedFoodIds =3D [];
-const cfg =3D ROUND_CONFIGS[currentRoundIndex];
-roundPill.textContent =3D `=E7=AC=AC ${cfg.round} / 3 =E5=B1=80=EF=BC=88${c=
-fg.level}=EF=BC=89`;
-targetPill.textContent =3D `=E7=9B=AE=E6=A8=99 ${cfg.target} =E5=A4=A7=E5=
-=8D=A1=EF=BC=88=C2=B1${TOLERANCE}=EF=BC=89`;
+selectedFoodIds = [];
+const cfg = ROUND_CONFIGS[currentRoundIndex];
+roundPill.textContent = `第 ${cfg.round} / 3 局（${cfg.level}）`;
+targetPill.textContent = `目標 ${cfg.target} 大卡（±${TOLERANCE}）`;
 
 renderFoodGrid();
 renderPlate();
 showScreen(gameScreen);
 }
 
-// =E6=B8=B2=E6=9F=93=E4=B8=8A=E6=96=B9 18 =E7=A8=AE=E9=A3=9F=E6=9D=90=E5=
-=8D=A1=E7=89=87 (=E5=AE=8C=E5=85=A8=E4=B8=8D=E9=A1=AF=E7=A4=BA=E7=86=B1=E9=
-=87=8F)
+// 渲染上方 18 種食材卡片 (完全不顯示熱量)
 function renderFoodGrid() {
-foodGridEl.innerHTML =3D "";
-const isFull =3D selectedFoodIds.length >=3D MAX_SLOTS;
+foodGridEl.innerHTML = "";
+const isFull = selectedFoodIds.length >= MAX_SLOTS;
 
-FOODS.forEach(food =3D> {
-const isSelected =3D selectedFoodIds.includes(food.id);
-const card =3D document.createElement("button");
-card.type =3D "button";
-card.className =3D "food-card";
+FOODS.forEach(food => {
+const isSelected = selectedFoodIds.includes(food.id);
+const card = document.createElement("button");
+card.type = "button";
+card.className = "food-card";
 if (isSelected) card.classList.add("selected");
 else if (isFull) card.classList.add("disabled");
 
-card.innerHTML =3D `
-<div class=3D"food-img-wrap">${food.svg}</div>
-<span class=3D"food-name">${food.name}</span>
+card.innerHTML = `
+<div class="food-img-wrap">${food.svg}</div>
+<span class="food-name">${food.name}</span>
 `;
 
-card.addEventListener("click", () =3D> {
+card.addEventListener("click", () => {
 if (isSelected) {
 removeFood(food.id);
 } else if (selectedFoodIds.length < MAX_SLOTS) {
 addFood(food.id);
 } else {
-showToast("=E9=A4=90=E7=9B=A4=E5=B7=B2=E7=B6=93=E6=94=BE=E6=BB=BF 5 =E6=A8=
-=A3=E9=A3=9F=E6=9D=90=E4=BA=86");
+showToast("餐盤已經放滿 5 樣食材了");
 }
 });
 
@@ -1319,31 +1093,28 @@ foodGridEl.appendChild(card);
 });
 }
 
-// =E6=B8=B2=E6=9F=93=E4=B8=8B=E6=96=B9 5 =E5=80=8B=E9=A4=90=E7=9B=A4=E4=BD=
-=8D=E7=BD=AE (=E5=AE=8C=E5=85=A8=E4=B8=8D=E9=A1=AF=E7=A4=BA=E7=86=B1=E9=87=
-=8F)
+// 渲染下方 5 個餐盤位置 (完全不顯示熱量)
 function renderPlate() {
-plateSlotsEl.innerHTML =3D "";
-selectedCountEl.textContent =3D selectedFoodIds.length;
-btnSubmit.disabled =3D selectedFoodIds.length !=3D=3D MAX_SLOTS;
+plateSlotsEl.innerHTML = "";
+selectedCountEl.textContent = selectedFoodIds.length;
+btnSubmit.disabled = selectedFoodIds.length !== MAX_SLOTS;
 
-for (let i =3D 0; i < MAX_SLOTS; i++) {
-const slot =3D document.createElement("div");
-const foodId =3D selectedFoodIds[i];
+for (let i = 0; i < MAX_SLOTS; i++) {
+const slot = document.createElement("div");
+const foodId = selectedFoodIds[i];
 
 if (foodId) {
-const food =3D FOODS.find(f =3D> f.id =3D=3D=3D foodId);
-slot.className =3D "slot filled";
-slot.innerHTML =3D `
-<div class=3D"food-img-wrap">${food.svg}</div>
-<span class=3D"food-name">${food.name}</span>
-<span class=3D"slot-remove-tip">=E9=BB=9E=E6=93=8A=E7=A7=BB=E9=99=A4</span>
+const food = FOODS.find(f => f.id === foodId);
+slot.className = "slot filled";
+slot.innerHTML = `
+<div class="food-img-wrap">${food.svg}</div>
+<span class="food-name">${food.name}</span>
+<span class="slot-remove-tip">點擊移除</span>
 `;
-slot.addEventListener("click", () =3D> removeFood(foodId));
+slot.addEventListener("click", () => removeFood(foodId));
 } else {
-slot.className =3D "slot";
-slot.innerHTML =3D `<span class=3D"slot-empty-label">=E9=A4=90=E7=9B=A4 ${i=
- + 1}</span>`;
+slot.className = "slot";
+slot.innerHTML = `<span class="slot-empty-label">餐盤 ${i + 1}</span>`;
 }
 
 plateSlotsEl.appendChild(slot);
@@ -1351,31 +1122,27 @@ plateSlotsEl.appendChild(slot);
 }
 
 function addFood(id) {
-if (selectedFoodIds.includes(id) || selectedFoodIds.length >=3D MAX_SLOTS)
-return;
+if (selectedFoodIds.includes(id) || selectedFoodIds.length >= MAX_SLOTS) return;
 selectedFoodIds.push(id);
 renderFoodGrid();
 renderPlate();
 }
 
 function removeFood(id) {
-selectedFoodIds =3D selectedFoodIds.filter(item =3D> item !=3D=3D id);
+selectedFoodIds = selectedFoodIds.filter(item => item !== id);
 renderFoodGrid();
 renderPlate();
 }
 
-// =E9=80=81=E5=87=BA=E9=A4=90=E7=9B=A4=EF=BC=8C=E6=8F=AD=E6=9B=89=E7=9C=9F=
-=E5=AF=A6=E7=86=B1=E9=87=8F
+// 送出餐盤，揭曉真實熱量
 function submitRound() {
-if (selectedFoodIds.length !=3D=3D MAX_SLOTS) return;
+if (selectedFoodIds.length !== MAX_SLOTS) return;
 
-const cfg =3D ROUND_CONFIGS[currentRoundIndex];
-const chosenFoods =3D selectedFoodIds.map(id =3D> FOODS.find(f =3D> f.id =
-=3D=3D=3D id));
-const actualTotal =3D chosenFoods.reduce((sum, item) =3D> sum + item.kcal, =
-0);
-const diff =3D actualTotal - cfg.target;
-const isPass =3D Math.abs(diff) <=3D TOLERANCE;
+const cfg = ROUND_CONFIGS[currentRoundIndex];
+const chosenFoods = selectedFoodIds.map(id => FOODS.find(f => f.id === id));
+const actualTotal = chosenFoods.reduce((sum, item) => sum + item.kcal, 0);
+const diff = actualTotal - cfg.target;
+const isPass = Math.abs(diff) <= TOLERANCE;
 
 roundHistory.push({
 round: cfg.round,
@@ -1386,110 +1153,87 @@ diff,
 isPass
 });
 
-const badge =3D document.getElementById("round-badge");
-badge.className =3D `result-badge ${isPass ? "pass" : "fail"}`;
-badge.textContent =3D isPass ? "=E6=9C=AC=E5=B1=80=E9=81=8E=E9=97=9C" : "=
-=E6=9C=AC=E5=B1=80=E5=A4=B1=E6=95=97";
+const badge = document.getElementById("round-badge");
+badge.className = `result-badge ${isPass ? "pass" : "fail"}`;
+badge.textContent = isPass ? "本局過關" : "本局失敗";
 
-const title =3D document.getElementById("round-result-title");
-if (isPass) title.textContent =3D "=E7=9B=B4=E8=A6=BA=E8=B6=85=E6=BA=96=EF=
-=BC=8C=E7=86=B1=E9=87=8F=E5=89=9B=E5=89=9B=E5=A5=BD";
-else if (diff > 0) title.textContent =3D "=E9=80=99=E7=9B=A4=E7=A8=8D=E5=BE=
-=AE=E8=B1=90=E7=9B=9B=E4=BA=86=E4=B8=80=E9=BB=9E=E9=BB=9E";
-else title.textContent =3D "=E9=80=99=E7=9B=A4=E7=A8=8D=E5=BE=AE=E6=B8=85=
-=E6=B7=A1=E4=BA=86=E4=B8=80=E9=BB=9E=E9=BB=9E";
+const title = document.getElementById("round-result-title");
+if (isPass) title.textContent = "直覺超準，熱量剛剛好";
+else if (diff > 0) title.textContent = "這盤稍微豐盛了一點點";
+else title.textContent = "這盤稍微清淡了一點點";
 
-document.getElementById("res-target").textContent =3D `${cfg.target} =E5=A4=
-=A7=E5=8D=A1`;
-document.getElementById("res-actual").textContent =3D `${actualTotal} =E5=
-=A4=A7=E5=8D=A1`;
-document.getElementById("res-diff").textContent =3D diff > 0 ? `+${diff} =
-=E5=A4=A7=E5=8D=A1`
-: `${diff} =E5=A4=A7=E5=8D=A1`;
+document.getElementById("res-target").textContent = `${cfg.target} 大卡`;
+document.getElementById("res-actual").textContent = `${actualTotal} 大卡`;
+document.getElementById("res-diff").textContent = diff > 0 ? `+${diff} 大卡` : `${diff} 大卡`;
 
-document.getElementById("res-detail-rows").innerHTML =3D chosenFoods.map(fo=
-od
-=3D> `
-<div class=3D"detail-row">
-<div class=3D"detail-food-info">
+document.getElementById("res-detail-rows").innerHTML = chosenFoods.map(food => `
+<div class="detail-row">
+<div class="detail-food-info">
 ${food.svg}
 <span>${food.name}</span>
 </div>
-<strong>${food.kcal} =E5=A4=A7=E5=8D=A1</strong>
+<strong>${food.kcal} 大卡</strong>
 </div>
 `).join("");
 
-const btnNext =3D document.getElementById("btn-next-round");
-btnNext.textContent =3D currentRoundIndex < ROUND_CONFIGS.length - 1 ?
-"=E9=80=B2=E5=85=A5=E4=B8=8B=E4=B8=80=E5=B1=80" : "=E6=9F=A5=E7=9C=8B=E5=8B=
-=95=E7=89=A9=E4=BA=BA=E6=A0=BC";
+const btnNext = document.getElementById("btn-next-round");
+btnNext.textContent = currentRoundIndex < ROUND_CONFIGS.length - 1 ? "進入下一局" : "查看動物人格";
 
 showScreen(roundResultScreen);
 }
 
-// =E8=A8=88=E7=AE=97=E4=B8=A6=E9=A1=AF=E7=A4=BA=E6=9C=80=E7=B5=82=E5=8B=95=
-=E7=89=A9=E4=BA=BA=E6=A0=BC
+// 計算並顯示最終動物人格
 function showFinalResult() {
-const passCount =3D roundHistory.filter(r =3D> r.isPass).length;
-const avgDiff =3D roundHistory.reduce((sum, r) =3D> sum + r.diff, 0) /
-roundHistory.length;
+const passCount = roundHistory.filter(r => r.isPass).length;
+const avgDiff = roundHistory.reduce((sum, r) => sum + r.diff, 0) / roundHistory.length;
 
-let key =3D "capybara";
-if (passCount >=3D 2) {
-key =3D "capybara";
-} else if (passCount =3D=3D=3D 1) {
-key =3D avgDiff >=3D 0 ? "shiba" : "cat";
+let key = "capybara";
+if (passCount >= 2) {
+key = "capybara";
+} else if (passCount === 1) {
+key = avgDiff >= 0 ? "shiba" : "cat";
 } else {
-key =3D avgDiff >=3D 0 ? "hamster" : "redpanda";
+key = avgDiff >= 0 ? "hamster" : "redpanda";
 }
 
-const persona =3D ANIMAL_PERSONAS[key];
-document.getElementById("animal-svg-container").innerHTML =3D persona.svg;
-document.getElementById("animal-name").textContent =3D persona.name;
-document.getElementById("animal-subtitle").textContent =3D persona.subtitle=
-;
-document.getElementById("animal-desc").textContent =3D persona.desc;
-document.getElementById("animal-advice").textContent =3D persona.advice;
+const persona = ANIMAL_PERSONAS[key];
+document.getElementById("animal-svg-container").innerHTML = persona.svg;
+document.getElementById("animal-name").textContent = persona.name;
+document.getElementById("animal-subtitle").textContent = persona.subtitle;
+document.getElementById("animal-desc").textContent = persona.desc;
+document.getElementById("animal-advice").textContent = persona.advice;
 
-roundPill.textContent =3D "=E4=B8=89=E5=B1=80=E6=8C=91=E6=88=B0=E5=AE=8C=E6=
-=88=90";
-targetPill.textContent =3D `=E5=85=B1=E9=81=8E=E9=97=9C ${passCount} / 3 =
-=E5=B1=80`;
+roundPill.textContent = "三局挑戰完成";
+targetPill.textContent = `共過關 ${passCount} / 3 局`;
 
-document.getElementById("history-tbody").innerHTML =3D roundHistory.map(r =
-=3D> `
+document.getElementById("history-tbody").innerHTML = roundHistory.map(r => `
 <tr>
-<td>=E7=AC=AC ${r.round} =E5=B1=80</td>
-<td>${r.target} =E5=A4=A7=E5=8D=A1</td>
-<td>${r.actual} =E5=A4=A7=E5=8D=A1</td>
-<td>${r.diff > 0 ? "+" + r.diff : r.diff} =E5=A4=A7=E5=8D=A1</td>
-<td style=3D"font-weight:700;color:${r.isPass ? "#4D6B53" :
-"#A85532"};">${r.isPass ? "=E9=81=8E=E9=97=9C" : "=E5=A4=B1=E6=95=97"}</td>
+<td>第 ${r.round} 局</td>
+<td>${r.target} 大卡</td>
+<td>${r.actual} 大卡</td>
+<td>${r.diff > 0 ? "+" + r.diff : r.diff} 大卡</td>
+<td style="font-weight:700;color:${r.isPass ? "#4D6B53" : "#A85532"};">${r.isPass ? "過關" : "失敗"}</td>
 </tr>
 `).join("");
 
 showScreen(finalScreen);
 }
 
-/* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D
-6. =E4=BA=8B=E4=BB=B6=E7=B6=81=E5=AE=9A
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
-=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D */
+/* =========================================
+6. 事件綁定
+========================================= */
 document.getElementById("btn-start").addEventListener("click", startGame);
-document.getElementById("btn-restart").addEventListener("click", startGame)=
-;
+document.getElementById("btn-restart").addEventListener("click", startGame);
 
-document.getElementById("btn-clear").addEventListener("click", () =3D> {
-selectedFoodIds =3D [];
+document.getElementById("btn-clear").addEventListener("click", () => {
+selectedFoodIds = [];
 renderFoodGrid();
 renderPlate();
 });
 
 btnSubmit.addEventListener("click", submitRound);
 
-document.getElementById("btn-next-round").addEventListener("click", () =3D>=
- {
+document.getElementById("btn-next-round").addEventListener("click", () => {
 if (currentRoundIndex < ROUND_CONFIGS.length - 1) {
 currentRoundIndex++;
 startRound();
